@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# File cá nhân của Visual Studio
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# Thư mục build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# File log
+*.log
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+
+# SQL Server local database files
+*.mdf
+*.ldf
